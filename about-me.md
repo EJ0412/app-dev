@@ -12,6 +12,7 @@ Here are some of my favorite hobbies:
 - Watching movies and series
 - Listening to music
 - Exploring new technologies
+- Riding motorcycle
 
 ## Favorite Programming Language
 
