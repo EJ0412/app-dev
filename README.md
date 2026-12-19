@@ -20,5 +20,5 @@ Contains my five favorite movies, their descriptions, and my favorite movie genr
 
 - **about-me.md** – My personal introduction.
 - **favorites/movies.md** – My favorite movies and descriptions.
-- **README.md** – Information about this repository.
+- **README.md** – Information about this repository
 
